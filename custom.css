@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+    font-family: Roboto;
+    padding-top: 10px;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 15px;
+}
+
+.site-header {
+    top: 0;
+    width: 100%;
+    background-color: white;
+    position: fixed;
+}
+
+.nav-container {
+    align-items: center;
+    display: flex;
+}
+
+.logo-image {
+    width: 80px;
+    height: 70px;
+}
+
+.nav-links li a {
+    padding: 8px 12px;
+    color: #323a4b;
+    font-size: 16px;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+@media (min-width:768px) {
+    .nav-links {
+        width: auto;
+        margin-left: auto;
+        margin-top: 0;
+        justify-content: flex-end;
+    }
+}
+
+.banner {
+    height: 100vh;
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/foodmunch-banner-bg.png");
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-content {
+    text-align: center;
+
+}
+
+.banner h1 {
+    color: #ffffff;
+    font-weight: 400;
+    font-size: 50px;
+    margin-bottom: 30px;
+
+}
+
+.banner p {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.banner-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.custom-button {
+    background-color: #d0b200;
+    color: white;
+    border: none;
+}
+
+.custom-outline-button {
+    background: transparent;
+    color: #d0b200;
+    border: 1px solid #d0b200;
+}
+
+.custom-button,
+.custom-outline-button {
+    width: 120px;
+    height: 40px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 6px;
+}
+
+.whychooseus {
+    background: white;
+}
+
+.wcu-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.wcu-section h1 {
+    font-size: 22px;
+}
+
+.features-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+}
+
+.features-card {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+    padding: 24px;
+    border: 1px solid #e5eaf4;
+    border-radius: 10px;
+    background: white;
+}
+
+.features-card>img {
+    margin: auto;
+}
+
+.menu-container {
+    display: flex;
+}
